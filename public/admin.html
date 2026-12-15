@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#713b25">
+    <title>Admin | Schmunck's Sandwhich Shack</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/admin.js" defer></script>
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Schmunck's Sandwhich Shack home">
+        Schmunck's Sandwhich Shack
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/">View customer site</a>
+        <a href="/#menu">Menu</a>
+        <a href="/#events">Events</a>
+      </nav>
+    </header>
+    <main class="admin-main section">
+      <div class="admin-heading">
+        <h1>Admin Page</h1>
+        <p>Add menu items and events using the forms below.</p>
+      </div>
+      <div class="admin-grid">
+        <section class="form-card">
+          <div class="form-heading"><h2>New menu item</h2></div>
+          <form id="menu-form">
+            <label for="menu-name">Item name</label>
+            <input id="menu-name" name="name" maxlength="80" required>
+            <label for="menu-description">Description</label>
+            <textarea id="menu-description" name="description" maxlength="500" rows="3" required></textarea>
+            <div class="form-row">
+              <div><label for="menu-price">Price (USD)</label><input id="menu-price" name="price" type="number" min="0" step="0.01" required></div>
+              <div><label for="menu-image">Image URL</label><input id="menu-image" name="image" type="url" placeholder="https://…" required></div>
+            </div>
+            <button class="button button-dark form-submit" type="submit">Add menu item</button>
+            <p id="menu-form-status" class="form-status" role="status"></p>
+          </form>
+        </section>
+
+        <section class="form-card">
+          <div class="form-heading"><h2>New event</h2></div>
+          <form id="event-form">
+            <label for="event-name">Event name</label>
+            <input id="event-name" name="name" maxlength="100" required>
+            <label for="event-location">Location</label>
+            <input id="event-location" name="location" maxlength="200" required>
+            <div class="form-row">
+              <div><label for="event-date">Date</label><input id="event-date" name="date" type="date" required></div>
+              <div><label for="event-time">Time</label><input id="event-time" name="time" type="time" required></div>
+            </div>
+            <button class="button button-dark form-submit" type="submit">Add event</button>
+            <p id="event-form-status" class="form-status" role="status"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="/">
+        Schmunck's Sandwhich Shack
+      </a>
+      <a href="/">Back to the home page</a>
+    </footer>
+  </body>
+</html>

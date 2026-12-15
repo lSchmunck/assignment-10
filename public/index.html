@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#713b25">
+    <meta name="description" content="See the sandwich menu and upcoming stops for Schmunck's Sandwhich Shack.">
+    <title>Schmunck's Sandwhich Shack</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/home.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Schmunck's Sandwhich Shack home">
+        Schmunck's Sandwhich Shack
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#menu">Our menu</a>
+        <a href="#events">Find the truck</a>
+        <a href="/admin">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Welcome to Schmunck's Sandwhich Shack!</h1>
+          <p class="hero-copy">Check out our sandwiches and melts, and find out where our food truck will be next.</p>
+          <a class="button button-dark" href="#menu">See the menu</a>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu">
+        <div class="section-heading">
+          <div>
+            <h2>Our Menu</h2>
+          </div>
+          <p class="section-aside">Here's what we're serving.</p>
+        </div>
+        <div id="menu-status" class="status-message" role="status">Loading today's menu…</div>
+        <div id="menu-grid" class="menu-grid"></div>
+      </section>
+
+      <section class="events-section" id="events">
+        <div class="section events-inner">
+          <div class="events-intro">
+            <h2>Upcoming Events</h2>
+            <p>Click an event for more information.</p>
+          </div>
+          <div class="events-list-wrap">
+            <div id="events-status" class="status-message" role="status">Loading upcoming stops…</div>
+            <div id="events-list" class="events-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="/">
+        Schmunck's Sandwhich Shack
+      </a>
+      <p>Thanks for visiting!</p>
+      <a href="#menu">Back to menu</a>
+    </footer>
+  </body>
+</html>

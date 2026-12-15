@@ -1,0 +1,308 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f6f1e7;
+  color: #3e2e25;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: #824122;
+}
+
+.site-header {
+  padding: 18px 8%;
+  background: #713b25;
+  color: white;
+}
+
+.brand {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.brand-mark,
+.brand-subtitle,
+.hero-art,
+.scroll-cue,
+.events-doodle,
+.form-icon,
+.menu-number {
+  display: none;
+}
+
+.main-nav {
+  margin-top: 8px;
+}
+
+.main-nav a {
+  display: inline-block;
+  margin-right: 20px;
+  color: white;
+}
+
+.hero {
+  padding: 30px 8%;
+  background: #efe3cd;
+  border-bottom: 3px solid #bb752f;
+}
+
+.hero h1 {
+  max-width: 700px;
+  margin: 8px 0;
+  font-size: 32px;
+}
+
+.hero-copy,
+.hero-note {
+  margin: 10px 0;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #81502e;
+  font-size: 13px;
+}
+
+.button {
+  display: inline-block;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 3px;
+  background: #9c4c28;
+  color: white;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #713b25;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.section {
+  width: 84%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.menu-section,
+.events-inner,
+.admin-main,
+.event-detail {
+  padding-top: 30px;
+  padding-bottom: 35px;
+}
+
+.section-heading h2,
+.events-intro h2,
+.admin-heading h1 {
+  margin: 5px 0 10px;
+}
+
+.section-aside,
+.events-intro p,
+.admin-heading p {
+  margin-top: 5px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.menu-card,
+.form-card,
+.event-detail-card {
+  padding: 15px;
+  border: 1px solid #c7b49b;
+  background: #fffdf8;
+}
+
+.menu-card-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.menu-card h3 {
+  margin: 10px 0 5px;
+}
+
+.menu-card p {
+  margin: 5px 0 10px;
+}
+
+.menu-price {
+  font-weight: bold;
+}
+
+.events-section {
+  border-top: 1px solid #c7b49b;
+  background: #ead9bc;
+}
+
+.events-list-heading {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.event-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  border: 1px solid #c7b49b;
+  border-bottom: 0;
+  background: #fffdf8;
+  color: #3e2e25;
+  text-decoration: none;
+}
+
+.event-row:last-child {
+  border-bottom: 1px solid #c7b49b;
+}
+
+.event-row:hover {
+  background: #f7ebd8;
+}
+
+.event-date {
+  min-width: 55px;
+}
+
+.event-date span,
+.event-date strong,
+.event-info strong,
+.event-info span {
+  display: block;
+}
+
+.event-info {
+  flex: 1;
+}
+
+.event-info span,
+.event-time {
+  color: #555;
+  font-size: 14px;
+}
+
+.site-footer {
+  padding: 20px 8%;
+  background: #713b25;
+  color: white;
+}
+
+.site-footer p {
+  margin: 5px 0;
+}
+
+.site-footer a {
+  color: white;
+}
+
+.event-detail-card {
+  margin-top: 20px;
+}
+
+.event-detail-card h1 {
+  margin: 8px 0;
+}
+
+.detail-fact {
+  margin: 12px 0;
+}
+
+.detail-fact span {
+  display: block;
+  color: #555;
+  font-size: 13px;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.form-heading h2 {
+  margin: 5px 0 15px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 2px;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.form-submit {
+  margin-top: 16px;
+}
+
+.form-status,
+.status-message {
+  margin: 10px 0;
+}
+
+.form-success {
+  color: #526b38;
+}
+
+.form-error,
+.status-error {
+  color: #a02222;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 650px) {
+  .section {
+    width: 90%;
+  }
+
+  .site-header,
+  .hero,
+  .site-footer {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .admin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-nav a {
+    margin-right: 12px;
+  }
+}
